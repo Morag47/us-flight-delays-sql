@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos crudos (se descargan de BTS)
+data/raw/
+*.zip
+*.csv
+!data/lookups/*.csv
